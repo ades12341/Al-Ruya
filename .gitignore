@@ -1,0 +1,30 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+VENV/
+.Python
+# Flask
+instance/
+.webassets-cache
+# OS files
+.DS_Store
+Thumbs.db
+# Netlify
+.netlify/
+# IDE
+.vscode/
+.idea/
+# Misc
+*.log
+
+# Isolated Storage & Tunnel configs
+Isolated_Registrations_Data/
+*.tunnel
+cloudflared.exe
+.cloudflared/
+sync_payload_*.json

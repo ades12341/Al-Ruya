@@ -1,0 +1,24 @@
+[build]
+  publish = "public"
+  command = "echo 'No build step needed'"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Content-Type = "text/css; charset=utf-8"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=utf-8"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+
+# Redirect all routes to index.html for SPA behaviour
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
